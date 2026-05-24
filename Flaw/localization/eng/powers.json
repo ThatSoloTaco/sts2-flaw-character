@@ -1,0 +1,32 @@
+{
+  "FLAW-PLASMA_NEXT_TURN_POWER.description": "[gold]Channel[/gold] 1 [gold]Plasma[/gold] next turn.",
+  "FLAW-PLASMA_NEXT_TURN_POWER.smartDescription": "[gold]Channel[/gold] [aqua]{Amount}[/aqua] additional {plasmaPrefix:plasmaIcons(1)} next turn.",
+  "FLAW-PLASMA_NEXT_TURN_POWER.title": "Plasma Next Turn",
+
+  "FLAW-PLASMA_NEXT_TURN_POWER.description": "",
+  "FLAW-PLASMA_NEXT_TURN_POWER.smartDescription": "",
+  "FLAW-PLASMA_NEXT_TURN_POWER.title": "Plasma Next Turn",
+  
+  "FLAW-BURNING_POWER.description": "At the start of your turn, gain Burn Cards equal to orb slots.",
+  "FLAW-BURNING_POWER.smartDescription": "At the start of your turn, gain Burn Cards equal to orb slots.",
+  "FLAW-BURNING_POWER.title": "Burning",
+  
+  "FLAW-HYPERSPACE_POWER.description": "At the end of your turn, gain 1 Orb slot.",
+  "FLAW-HYPERSPACE_POWER.smartDescription": "At the end of your turn, gain 1 Orb slot.",
+  "FLAW-HYPERSPACE_POWER.title": "Hyperspace",
+  "FLAW-DARK_ENERGY_POWER.description": "At the start of each round, Lose Stack as Energy. Gain 1 Max Energy for the rest of combat.",
+  "FLAW-DARK_ENERGY_POWER.smartDescription": "At the start of each round, Lose Stack as Energy. Gain 1 Max Energy for the rest of combat.",
+  "FLAW-DARK_ENERGY_POWER.title": "Dark Energy",
+  "FLAW-PLASMATIC_GOO_POWER.description": "Gain Energy at the start of each turn.",
+  "FLAW-PLASMATIC_GOO_POWER.smartDescription": "Gain Energy at the start of each turn.",
+  "FLAW-PLASMATIC_GOO_POWER.title": "Plasmatic Goo",
+  "FLAW-HEAT_SHIELD_POWER.description": "Prevent the next 5 Burn cards from being added to your deck.",
+  "FLAW-HEAT_SHIELD_POWER.smartDescription": "Prevent the next 5 Burn cards from being added to your deck.",
+  "FLAW-HEAT_SHIELD_POWER.title": "Heat Shield",
+  "FLAW-INCENDIARY_POWER.description": "Additional Damage taken from burn cards.",
+  "FLAW-INCENDIARY_POWER.smartDescription": "Additional Damage taken from burn cards.",
+  "FLAW-INCENDIARY_POWER.title": "Incendiary",
+  "FLAW-SLOPPY_POWER.description": "At the start of each turn,\nyour first 3 cards are played for you at 0 cost.\nChance to exhaust card before played.",
+  "FLAW-SLOPPY_POWER.smartDescription": "At the start of each turn,\nyour first 3 cards are played for you at 0 cost.\nChance to exhaust card before played.",
+  "FLAW-SLOPPY_POWER.title": "Sloppy"
+}

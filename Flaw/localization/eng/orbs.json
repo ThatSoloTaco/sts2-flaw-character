@@ -1,0 +1,11 @@
+{
+  "FLAW-MOLTEN_ORB.title": "Molten Orb",
+  "FLAW-MOLTEN_ORB.description": "Orb: Channels itself and burns players",
+  "FLAW-MOLTEN_ORB.smartDescription": "[gold]Passive:[/gold] At the end of turn,\nChannel a Burning Orb.\n[gold]Evoke:[/gold] Add a burn card. Deal 2 Damage to All. Evoke all other burning orbs.",
+  "FLAW-DECAYING_ORB.title": "Decaying Orb",
+  "FLAW-DECAYING_ORB.description": "Orb: Grants Energy if used fast enough",
+  "FLAW-DECAYING_ORB.smartDescription": "[gold]Passive:[/gold] At the end of turn,\nTransform into a Burning Orb.\n[gold]Evoke:[/gold] Gain 3 Energy.",
+  "FLAW-WARPING_ORB.title": "Warping Orb",
+  "FLAW-WARPING_ORB.description": "Orb: Manipulates Orb Slots.",
+  "FLAW-WARPING_ORB.smartDescription": "[gold]Passive:[/gold] At the start of turn,\nLose 1 Energy.\n[gold]Evoke:[/gold] Gain 1 Orb Slots."
+}

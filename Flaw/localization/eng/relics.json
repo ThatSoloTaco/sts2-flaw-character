@@ -1,0 +1,15 @@
+{
+  "FLAW-MELTING_CELL.description": "At the start of each combat, [gold]Channel[/gold] [blue]{Decaying}[/blue] [gold]Decaying[/gold].",
+  "FLAW-MELTING_CELL.flavor": "[red]Details for this relic will be revealed in the future...[/red]",
+  "FLAW-MELTING_CELL.title": "Melting Cell",
+  "FLAW-STABILIZING_CELL.description": "[gold]Decaying[/gold] Orbs [gold]Channel[/gold] as [gold]Plasma[/gold] Orbs",
+  "FLAW-STABILIZING_CELL.flavor": "[red]Details for this relic will be revealed in the future...[/red]",
+  "FLAW-STABILIZING_CELL.title": "Stabilizing Cell",
+
+  "FLAW-FRIENDSHIP_BRACELINK_DEFECT.description": "Card rewards now contain cards from Flaw.",
+  "FLAW-FRIENDSHIP_BRACELINK_DEFECT.flavor": "[red]Details for this relic will be revealed in the future...[/red]",
+  "FLAW-FRIENDSHIP_BRACELINK_DEFECT.title": "Friendship Bracelink",
+  "FLAW-FRIENDSHIP_BRACELINK_FLAW.description": "Card rewards now contain cards from Defect.",
+  "FLAW-FRIENDSHIP_BRACELINK_FLAW.flavor": "[red]Details for this relic will be revealed in the future...[/red]",
+  "FLAW-FRIENDSHIP_BRACELINK_FLAW.title": "Friendship Bracelink"
+}

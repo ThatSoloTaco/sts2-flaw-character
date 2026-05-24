@@ -1,0 +1,18 @@
+{
+  "FLAW-FLAW.aromaPrinciple": "[sine][aqua]0011 1110 0011 1110...[/aqua][/sine]",
+  "FLAW-FLAW.banter.alive.endTurnPing": "[jitter]0x52454120 0x44592054 0x4F205255 0x4D424C45[/jitter]",
+  "FLAW-FLAW.banter.dead.endTurnPing": ".",
+  "FLAW-FLAW.cardsModifierDescription": "Flaw cards will now appear in rewards and shops.",
+  "FLAW-FLAW.cardsModifierTitle": "Flaw Cards",
+  "FLAW-FLAW.description": "An automaton pushing it's limits to find it's friends\nUses lost construct technology at the cost of itself.",
+  "FLAW-FLAW.eventDeathPrevention": "Where are you?",
+  "FLAW-FLAW.goldMonologue": "[sine]More gold for more upgrades![/sine]",
+  "FLAW-FLAW.possessiveAdjective": "its",
+  "FLAW-FLAW.pronounObject": "it",
+  "FLAW-FLAW.pronounPossessive": "its",
+  "FLAW-FLAW.pronounSubject": "it",
+  "FLAW-FLAW.title": "The Flaw",
+  "FLAW-FLAW.titleObject": "The Flaw",
+  "FLAW-FLAW.unlockText": "Play a single run with [blue]{Prerequisite}[/blue] to unlock this character."
+}
+
